@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            direction: rtl;
+            background-color: #eef2f3;
+            margin: 0;
+            padding: 0;
+            color: #333;
+        }
+        header {
+            background: #00203A;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+            transition: background 0.3s;
+        }
+        header:hover {
+            background: #003B5C;
+        }
+        nav {
+            background: #fff;
+            padding: 10px;
+            text-align: center;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+        nav a {
+            color: #00203A;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+        nav a:hover {
+            color: #4CAF50;
+        }
+        .dropdown {
+            display: inline-block;
+            position: relative;
+        }
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            background-color: #f9f9f9;
+            min-width: 160px;
+            z-index: 1;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+        .dropdown:hover .dropdown-content {
+            display: block;
+        }
+        .dropdown-content a {
+            color: #333;
+            padding: 12px 16px;
+            text-decoration: none;
+            display: block;
+            transition: background 0.3s;
+        }
+        .dropdown-content a:hover {
+            background-color: #00203A;
+        }
+        .container {
+            width: 90%;
+            max-width: 800px;
+            margin: 20px auto;
+            padding: 20px;
+            background: white;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+            border-radius: 10px;
+            transition: transform 0.3s;
+        }
+        .container:hover {
+            transform: scale(1.01);
+        }
+        h1 {
+            font-size: 2.5em;
+            margin: 0;
+        }
+        h2 {
+            color: #00203A;
+            margin-top: 20px;
+        }
+        h3 {
+            margin-top: 15px;
+            color: #333;
+        }
+        ul {
+            list-style-type: none;
+            padding: 0;
+        }
+        li {
+            margin: 10px 0;
+            padding: 15px;
+            background: #97CADB;
+            border-left: 5px solid #000;
+            border-radius: 5px;
+            transition: background 0.3s;
+        }
+        li:hover {
+            background: #f1f1f1;
+        }
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #00203A;
+            color: white;
+            border-top: 1px solid #00203A;
+        }
+        .whatsapp-button {
+            position: fixed;
+            bottom: 20px;
+            left: 20px;
+            width: 60px;
+            height: 60px;
+            background-color: #00203A;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            z-index: 1000;
+            transition: transform 0.3s;
+        }
+        .whatsapp-button:hover {
+            transform: scale(1.1);
+        }
+        .whatsapp-icon {
+            color: white;
+            font-size: 30px;
+        }
+        .bran img {
+            width: 100%;
+            max-width: 290px;
+            height: auto;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <a class="bran">
+        <img src="https://files.catbox.moe/7cotsy.png" alt="logo">
+    </a>
+</header>
+
+<nav>
+    <a href="#about">عن المنصة</a>
+    <div class="dropdown">
+        <a href="#services">خدماتنا</a>
+        <div class="dropdown-content">
+            <a href="#research">إعداد بحوث علمية</a>
+            <a href="#design">تصميم الصور والإعلانات</a>
+            <a href="#studies">دراسات إسلامية</a>
+            <a href="#consultation">استشارات أكاديمية</a>
+        </div>
+    </div>
+    <a href="#contact">تواصل معنا</a>
+</nav>
+
+<div class="container">
+    <h2 id="about">هل تحتاج إلى دعم في إعداد بحوثك العلمية والعملية؟</h2>
+    <p>نحن هنا لمساعدتك!</p>
+    
+    <h3>نقدم مجموعة متنوعة من الخدمات:</h3>
+    <ul>
+        <li>إعداد بحوث علمية ورسائل ماجستير ودكتوراه.</li>
+        <li>تصميم الصور والإعلانات لجذب الانتباه.</li>
+        <li>دراسات إسلامية شاملة.</li>
+        <li>إعداد التكاليف الجامعية للطلاب.</li>
+        <li>إعداد الخطط البحثية بشكل احترافي.</li>
+    </ul>
+
+    <h3 id="contact">للتواصل والاستفسار:</h3>
+    <p>
+        <a href="https://wa.me/+967711315089">تواصل معنا على واتساب</a>
+    </p>
+    
+    <p>دعنا نساعدك في تحقيق أهدافك الأكاديمية والمهنية!</p>
+</div>
+
+<footer>
+    <p>© 2025 منصة نور المعرفة</p>
+</footer>
+
+<!-- WhatsApp Button -->
+<a href="https://wa.me/+967711315089" class="whatsapp-button">
+    <span class="whatsapp-icon">📞</span>
+</a>
+
+</body>
+</html>
